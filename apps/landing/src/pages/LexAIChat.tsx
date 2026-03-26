@@ -167,7 +167,7 @@ export const LexAIChat: React.FC = () => {
                                 { label: 'CONTEXT', value: docData.court.split('•')[0].trim() },
                                 { label: 'DATE', value: 'Recent' },
                                 { label: 'AI STATUS', value: 'Analyzed' },
-                            ].map((item, i) => (
+                            ].map((item) => (
                                 <div key={item.label} className="flex-1 px-4 py-2.5 border-r last:border-0" style={{ background: C.bg, borderColor: C.border }}>
                                     <p className="text-xs font-black uppercase tracking-widest mb-0.5" style={{ color: C.textMuted, fontSize: '9px' }}>{item.label}</p>
                                     <p className="text-xs font-bold truncate" style={{ color: C.dark }}>{item.value}</p>

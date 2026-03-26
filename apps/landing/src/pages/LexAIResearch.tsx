@@ -31,9 +31,6 @@ export const LexAIResearch: React.FC = () => {
     const [isLoading, setIsLoading] = useState(false);
     const [results, setResults] = useState<CaseResult[]>([]);
     const [savedCases, setSavedCases] = useState<string[]>([]);
-    const [courtFilter, setCourtFilter] = useState('All Courts');
-    const [yearFilter, setYearFilter] = useState('All Years');
-    const [areaFilter, setAreaFilter] = useState('All Areas');
 
     const handleSearch = () => {
         if (!query.trim()) return;

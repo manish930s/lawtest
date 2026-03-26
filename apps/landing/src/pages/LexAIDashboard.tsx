@@ -222,7 +222,7 @@ export const LexAIDashboard: React.FC = () => {
                                 </div>
                                 <div className="p-3 space-y-1">
                                     {ACTIVITY.map((item, i) => (
-                                        <div key={i} className="flex items-start gap-3 p-3 rounded-xl cursor-pointer transition-all group" style={{ hover: undefined }}>
+                                        <div key={i} className="flex items-start gap-3 p-3 rounded-xl cursor-pointer transition-all group">
                                             <span className="text-base shrink-0 mt-0.5">{item.icon}</span>
                                             <div className="flex-1 min-w-0">
                                                 <p className="text-xs font-bold" style={{ color: C.dark }}>{item.title}</p>
