@@ -1,0 +1,19 @@
+{
+    "name": "startupkavach-monorepo",
+    "version": "1.0.0",
+    "private": true,
+    "workspaces": [
+        "apps/*",
+        "packages/*"
+    ],
+    "scripts": {
+        "dev:landing": "npm run dev --workspace=apps/landing",
+        "dev:dashboard": "npm run dev --workspace=apps/dashboard",
+        "build:landing": "npm run build --workspace=apps/landing",
+        "build:dashboard": "npm run build --workspace=apps/dashboard",
+        "dev": "npm run dev:landing"
+    },
+    "devDependencies": {
+        "typescript": "^5.3.3"
+    }
+}
